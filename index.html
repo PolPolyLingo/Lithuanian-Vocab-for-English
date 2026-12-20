@@ -373,7 +373,6 @@
         <div id="myModal" class="modal">
             <span class="close">&times;</span>
             <img class="modal-content" id="figure">
-            <div id="caption"></div>
         </div>
 		
         <footer>
@@ -1095,14 +1094,12 @@
         window.addEventListener("DOMContentLoaded", initializePage);
 
         var modal = document.getElementById("myModal");
-
         var modalImg = document.getElementById("figure");
-        var captionText = document.getElementById("caption");
 
         function open_modal(lt,src) {
             modal.style.display = "block";
             modalImg.src = src;
-            captionText.innerHTML = lt;
+            modalImg.alt = lt;
         };
 
         var span = document.getElementsByClassName("close")[0];
